@@ -127,7 +127,8 @@ h2 { font-size: clamp(38px, 5.2vw, 84px); line-height: .98; }
 .job .role p { margin-top: .7em; text-wrap: pretty; }
 .tags { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-top: 1.4em; color: var(--dim); font-size: 16px; }
 
-.open a { font-size: clamp(25px, 2.2vw, 34px); line-height: 1.2; font-weight: 450; font-stretch: 116%; letter-spacing: -.02em; }
+.open > a { font-size: clamp(25px, 2.2vw, 34px); line-height: 1.2; font-weight: 450; font-stretch: 116%; letter-spacing: -.02em; }
+.open .code { margin-left: 18px; font-size: 17px; font-weight: 400; font-stretch: 103%; letter-spacing: 0; white-space: nowrap; }
 .open small { display: block; margin-top: 8px; font-size: 15px; color: var(--dim); }
 
 #skillset { display: grid; gap: 4px; }
