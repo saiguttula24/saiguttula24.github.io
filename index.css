@@ -131,6 +131,10 @@ h2 { font-size: clamp(38px, 5.2vw, 84px); line-height: .98; }
 .open .code { margin-left: 18px; font-size: 17px; font-weight: 400; font-stretch: 103%; letter-spacing: 0; white-space: nowrap; }
 .open small { display: block; margin-top: 8px; font-size: 15px; color: var(--dim); }
 
+.more { min-height: 0; padding-block: 0; margin-bottom: 60vh; } /* gone before the next shape forms */
+.repos li + li { margin-top: .7em; }
+.repos a { font-weight: 600; margin-right: .3em; padding-block: 9px; } /* a taller target for fingers */
+
 #skillset { display: grid; gap: 4px; }
 #skillset button { all: unset; box-sizing: border-box; cursor: pointer; width: 100%; padding: 13px 0 14px; pointer-events: auto; position: relative; }
 #skillset button::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 1.5px; background: var(--x); transform: scaleX(.14); transform-origin: left; transition: transform .5s cubic-bezier(.2, .8, .2, 1); }
