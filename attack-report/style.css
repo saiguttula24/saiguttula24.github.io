@@ -1,0 +1,81 @@
+/* The attack report: the type and the colors of the portfolio, without its scene. A long text, made to be read to the end. */
+@font-face {
+  font-family: 'Mona Sans Variable'; font-style: normal; font-display: swap; font-weight: 200 900; font-stretch: 75% 125%;
+  src: url(../mona-sans-latin-wdth-normal.woff2) format('woff2-variations');
+}
+:root { --x: #ff5c52; --y: #6f95ff; --bg: #060708; --ink: #eff2f5; --dim: #b3bac3; --line: #252b33; color-scheme: dark; }
+* { box-sizing: border-box; }
+html { background: var(--bg); scroll-padding-top: 24px; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0 auto; padding: 0 clamp(20px, 5vw, 56px); max-width: calc(46rem + 2 * clamp(20px, 5vw, 56px));
+  color: var(--ink); font: 400 18px/1.65 'Mona Sans Variable', 'Helvetica Neue', Arial, sans-serif; font-stretch: 103%;
+  -webkit-font-smoothing: antialiased; overflow-wrap: break-word;
+}
+a { color: inherit; text-decoration: underline 1.5px var(--x); text-underline-offset: .28em; }
+a:hover { color: #fff; text-decoration-thickness: 3px; }
+:focus-visible { outline: 2px solid #3ce3a2; outline-offset: 4px; border-radius: 2px; }
+h1, h2, h3, p, ul, dl, dd, table { margin: 0; padding: 0; }
+
+header nav, footer nav { display: flex; flex-wrap: wrap; gap: 4px 32px; font-size: 16px; }
+header nav a, footer nav a { padding: 10px 0; }
+header { padding-top: 22px; }
+footer { margin-top: 5.5rem; padding: 26px 0 64px; border-top: 1px solid var(--line); }
+
+h1 { margin-top: clamp(56px, 13vh, 130px); font-weight: 250; font-stretch: 125%; font-size: clamp(40px, 7.4vw, 76px); line-height: 1; letter-spacing: -.035em; text-wrap: balance; }
+.date { margin-top: 1.4rem; color: var(--dim); }
+.date + p { margin-top: 2.2rem; font-size: clamp(20px, 2.3vw, 23px); line-height: 1.5; }
+h2 { margin-top: 5.5rem; font-weight: 300; font-stretch: 120%; font-size: clamp(29px, 4.4vw, 40px); line-height: 1.08; letter-spacing: -.03em; }
+p, ul, table, dl { margin-top: 1.3rem; }
+ul { list-style: none; }
+li { position: relative; padding-left: 1.5em; }
+li + li { margin-top: .7em; }
+li::before { content: ''; position: absolute; left: 0; top: .82em; width: .8em; height: 2px; background: var(--x); }
+strong { font-weight: 650; }
+
+/* The two results differ in word, weight and shape, so the color is not needed to tell them apart. */
+.broke, .held { white-space: nowrap; }
+.broke { font-weight: 650; }
+.broke::before, .held::before { content: ''; display: inline-block; width: .62em; height: .62em; margin-right: .5em; }
+.broke::before { background: var(--x); }
+.held::before { border: 2px solid var(--y); border-radius: 50%; }
+
+table { width: 100%; border-collapse: collapse; font-size: 16px; line-height: 1.4; }
+th, td { padding: 11px 16px 11px 0; text-align: left; vertical-align: top; font-weight: 400; border-top: 1px solid var(--line); }
+thead th { border: 0; color: var(--dim); font-size: 15px; }
+tbody th { font-weight: 550; }
+td:first-child { color: var(--dim); font-variant-numeric: tabular-nums; }
+td:nth-child(3) { color: var(--dim); }
+td:last-child { padding-right: 0; }
+thead th:first-child { font-size: 0; } /* the numbers explain themselves to the eye, and the word stays for screen readers */
+
+article { margin-top: 3.2rem; scroll-margin-top: 24px; }
+article:target h3 { text-decoration: underline 2px var(--y); text-underline-offset: .3em; }
+h3 { font-weight: 500; font-stretch: 112%; font-size: 23px; line-height: 1.25; letter-spacing: -.015em; }
+h3 span { color: var(--dim); font-weight: 400; margin-right: .3em; font-variant-numeric: tabular-nums; }
+h3 + p { margin-top: .7rem; }
+dl { border-left: 2px solid var(--y); padding-left: 20px; }
+dt { color: var(--dim); font-size: 15px; }
+dd + dt { margin-top: 1rem; }
+
+@media (max-width: 700px) {
+  body { font-size: 17px; }
+  /* Each attack becomes a small block: nothing has to be pushed sideways. */
+  table, tbody, tr, th, td { display: block; }
+  thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  tbody tr { display: grid; grid-template-columns: 2.1em 1fr; padding: 13px 0; border-top: 1px solid var(--line); }
+  tbody th, tbody td { grid-column: 2; padding: 0; border: 0; }
+  tbody td:first-child { grid-column: 1; grid-row: 1; }
+  tbody th a { display: inline-block; padding-block: 3px; }
+  tbody td { margin-top: 3px; font-size: 15px; }
+}
+@media print {
+  :root { --bg: #fff; --ink: #000; --dim: #444; --line: #bbb; color-scheme: light; }
+  body { font-size: 11pt; max-width: none; }
+  header, footer { display: none; }
+  h1 { margin-top: 0; }
+  h2, article { margin-top: 2rem; }
+  h2, h3 { break-after: avoid; }
+  article, tr { break-inside: avoid; }
+  .broke::before, .held::before { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  a[href^='http']::after { content: ' (' attr(href) ')'; font-size: 9pt; color: var(--dim); }
+}
