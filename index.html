@@ -4,17 +4,17 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Sai Guttula, Agentic AI Engineer</title>
-  <meta name="description" content="Sai Guttula is an agentic AI engineer and full-stack developer building AI agents for healthcare. Try three live AI agents, and see experience, skills and security certificates.">
+  <meta name="description" content="Sai Guttula is an agentic AI engineer and full-stack developer building AI agents for healthcare. Try four live AI agents, and see experience, skills and security certificates.">
   <meta name="theme-color" content="#060708">
   <link rel="icon" href="./icon.svg" type="image/svg+xml">
   <link rel="icon" href="./icon.png" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="./icon.png">
-  <script type="module" crossorigin src="./index.js?v=6b9345ab"></script>
-  <link rel="stylesheet" crossorigin href="./index.css?v=e0f245d3">
+  <script type="module" crossorigin src="./index.js?v=091ef85d"></script>
+  <link rel="stylesheet" crossorigin href="./index.css?v=68eb4515">
   <link rel="preload" href="./mona-sans-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
   <meta property="og:type" content="website">
   <meta property="og:title" content="Sai Guttula, Agentic AI Engineer">
-  <meta property="og:description" content="Sai Guttula is an agentic AI engineer and full-stack developer building AI agents for healthcare. Try three live AI agents, and see experience, skills and security certificates.">
+  <meta property="og:description" content="Sai Guttula is an agentic AI engineer and full-stack developer building AI agents for healthcare. Try four live AI agents, and see experience, skills and security certificates.">
   <link rel="canonical" href="https://saiguttula24.github.io/">
   <meta property="og:url" content="https://saiguttula24.github.io/">
   <meta property="og:image" content="https://saiguttula24.github.io/preview.jpg">
@@ -44,6 +44,10 @@
       <div class="title">
         <h1>Sai <br>Guttula</h1>
         <p class="lede">I build AI agents for healthcare, and the full-stack software they run in.</p>
+        <nav id="tour" aria-label="Projects">
+        <a class="first" href="#projects"><span>Code Blue</span><small>Break this hospital. My AI repairs it.</small></a>
+        <p><span>Three more to try:</span> <a href="#visitprep">VisitPrep</a> <a href="#knightclass">Knight Class</a> <a href="#shopzone">ShopZone</a></p>
+      </nav>
       </div>
       <aside class="key">
         <p>Color shows the direction each strand runs, the way doctors read a DTI brain scan. Drag to turn it.</p>
@@ -108,8 +112,20 @@
   </article></div>
     </section>
 
-    <section class="panel right" data-shape="3">
+    <section class="panel right project" data-shape="3">
       <div class="copy" id="projects">
+    <h2>Code Blue</h2>
+    <p>Break the software of a small demo hospital, and an AI engineer repairs it. It reads logs and settings like an engineer on call, finds the cause, and asks you before risky steps.</p>
+    <p>Nothing is scripted. The hospital is real software in miniature and runs in your browser: seven programs, a real database, and people who pile up in the waiting room when something breaks.</p>
+    <p>Measured with the real AI: it repaired 21 of 25 breakdowns. A script that restarts everything repaired 2. What is forbidden, such as switching off a safety check, is blocked by code and not by a prompt.</p>
+    <p class="open"><a href="https://code-blue-hospital.vercel.app/" target="_blank" rel="noopener">Open Code Blue</a> <a class="code" href="https://github.com/saiguttula24/code-blue" target="_blank" rel="noopener">Code on GitHub</a><small>Press “Break something”. All patients are made up.</small></p>
+    <ul class="tags"><li>AI agents</li><li>Evals</li><li>Human approval</li><li>TypeScript</li><li>Angular</li><li>three.js</li><li>SQLite</li><li>Express.js</li><li>MongoDB</li><li>Cloudflare Workers AI</li><li>Vercel</li></ul>
+    <p class="fact">Online since December 2026.</p>
+  </div>
+    </section>
+
+    <section class="panel right project" data-nav="projects" data-shape="4">
+      <div class="copy" id="visitprep">
     <h2>VisitPrep</h2>
     <p>An AI agent that prepares a doctor’s visit. It reads the patient’s record, on the left, and writes a brief, on the right. Each strand between them is one of its 19 medical rules.</p>
     <p>Code decides what must not be missed and checks each of the AI’s statements against its source. A person approves every line.</p>
@@ -120,7 +136,19 @@
   </div>
     </section>
 
-    <section class="panel right" data-nav="projects" data-shape="4">
+    <section class="panel right project" data-nav="projects" data-shape="5">
+      <div class="copy" id="knightclass">
+    <h2>Knight Class</h2>
+    <p>Lost a chess game? Win it back. Type your Lichess or Chess.com name, and every game you lost lately lies there as a fallen king. You play on from the move that threw the win away, until your king stands up again.</p>
+    <p>I taught chess at Kings Chess Academy, and this knight comes from a chess set modelled in code. The bright line is its next move: one square ahead, two to the side.</p>
+    <p>A chess engine in the browser finds the moment. An AI coach explains what went wrong, and code checks every sentence against the engine. The page shows which sentences were thrown out.</p>
+    <p class="open"><a href="https://knight-class.vercel.app/" target="_blank" rel="noopener">Open Knight Class</a> <a class="code" href="https://github.com/saiguttula24/knight-class" target="_blank" rel="noopener">Code on GitHub</a><small>The first move wins. No account needed.</small></p>
+    <ul class="tags"><li>AI agents</li><li>Stockfish</li><li>chess.js</li><li>Angular</li><li>TypeScript</li><li>Express.js</li><li>MongoDB</li><li>Cloudflare Workers AI</li><li>Vercel</li></ul>
+    <p class="fact">Online since December 2026.</p>
+  </div>
+    </section>
+
+    <section class="panel right project" data-nav="projects" data-shape="6">
       <div class="copy" id="shopzone">
     <h2>ShopZone</h2>
     <p>A demo shop with an AI shopping assistant, built with Angular, Express and MongoDB. Each box in this cart is one of its 194 products.</p>
@@ -129,18 +157,6 @@
     <p class="open"><a href="https://shopzone-wine.vercel.app/" target="_blank" rel="noopener">Open ShopZone</a><small>Choose “Try the demo account”, then “Ask the assistant”. No sign-up needed.</small></p>
     <ul class="tags"><li>AI agents</li><li>Angular</li><li>NgRx</li><li>PrimeNG</li><li>TypeScript</li><li>Express.js</li><li>MongoDB</li><li>Fuse.js</li><li>Cloudflare Workers AI</li><li>Vercel</li></ul>
     <p class="fact">Shop built in August and September 2024, online with the assistant since December 2026.</p>
-  </div>
-    </section>
-
-    <section class="panel right" data-nav="projects" data-shape="5">
-      <div class="copy" id="knightclass">
-    <h2>Knight Class</h2>
-    <p>Paste a chess game. A chess engine finds the moves that decided it, and an AI agent explains them like a teacher: first a question, then your own try on the board, then the answer.</p>
-    <p>I taught chess at Kings Chess Academy, and this knight comes from a chess set modelled in code. The bright line is its next move: one square ahead, two to the side.</p>
-    <p>Moves and numbers come from the engine, words from the AI. Code checks every sentence against the engine: a move has to be possible, and a fork is only called a fork if the code found one. The page shows which sentences were thrown out, and why.</p>
-    <p class="open"><a href="https://knight-class.vercel.app/" target="_blank" rel="noopener">Open Knight Class</a> <a class="code" href="https://github.com/saiguttula24/knight-class" target="_blank" rel="noopener">Code on GitHub</a><small>Play the better move, or paste your own game. No sign-up needed.</small></p>
-    <ul class="tags"><li>AI agents</li><li>Stockfish</li><li>chess.js</li><li>Angular</li><li>TypeScript</li><li>Express.js</li><li>MongoDB</li><li>Cloudflare Workers AI</li><li>Vercel</li></ul>
-    <p class="fact">Online since December 2026.</p>
   </div>
     </section>
 
@@ -156,14 +172,14 @@
   </div>
     </section>
 
-    <section class="panel" data-shape="6">
+    <section class="panel" data-shape="7">
       <div class="copy" id="skills">
         <h2>What I work with</h2>
         <div id="skillset"><button type="button" aria-pressed="false" data-group="1"><b>AI and agents</b><span>Agentic AI development, AI agents, Generative AI, Large language models, Prompt engineering, Artificial intelligence</span></button><button type="button" aria-pressed="false" data-group="2"><b>Applications</b><span>Angular, React, TypeScript, JavaScript, HTML5, CSS, Node.js, NestJS, Express.js, Python, MongoDB, ClickHouse, REST APIs</span></button><button type="button" aria-pressed="false" data-group="3"><b>Cloud and tools</b><span>Cloud computing, AWS, Azure, Docker, Linux, Git</span></button><button type="button" aria-pressed="false" data-group="4"><b>Industry</b><span>Healthcare IT</span></button><button type="button" aria-pressed="false" data-group="5"><b>Security</b><span>Cybersecurity, Penetration testing, OWASP, Network security</span></button></div>
       </div>
     </section>
 
-    <section class="panel right" data-shape="7">
+    <section class="panel right" data-shape="8">
       <div class="copy" id="security">
         <h2>Top 1% on TryHackMe</h2>
         <p>I am also focused on cybersecurity, with hands-on offensive security practice. I keep growing in ethical hacking and AI integration so the systems I build stay secure.</p>
@@ -176,7 +192,7 @@
       </div>
     </section>
 
-    <section class="contact" id="contact" data-shape="8">
+    <section class="contact" id="contact" data-shape="9">
       <h2>Get in touch</h2>
       <p>Email me, or find me on LinkedIn. Five people I have worked with recommend me there, including my manager at SHC Technologies.</p>
       <ul id="links"><li><a href="mailto:saiguttula24@gmail.com"><span>Email</span><small>saiguttula24@gmail.com</small></a></li><li><a href="https://www.linkedin.com/in/sai-guttula" target="_blank" rel="noopener"><span>LinkedIn</span><small>sai-guttula</small></a></li><li><a href="https://github.com/saiguttula24" target="_blank" rel="noopener"><span>GitHub</span><small>saiguttula24</small></a></li><li><a href="https://tryhackme.com/p/saiguttula24" target="_blank" rel="noopener"><span>TryHackMe</span><small>saiguttula24</small></a></li><li><a href="https://www.hackerrank.com/profile/saiguttula24" target="_blank" rel="noopener"><span>HackerRank</span><small>saiguttula24</small></a></li></ul>
