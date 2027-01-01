@@ -131,6 +131,8 @@ h2 { font-size: clamp(38px, 5.2vw, 84px); line-height: .98; }
   mask: linear-gradient(transparent, #000 70px calc(100% - 70px), transparent), linear-gradient(90deg, transparent, #000 90px calc(100% - 90px), transparent);
   mask-composite: intersect;
 }
+/* Without this the darker part would make the page wider than the screen. */
+main { overflow-x: clip; }
 #links::before { inset: -130px -90px -60px calc(-1 * var(--gutter) - 90px); background: rgb(6 7 8 / .66); }
 
 .timeline { padding: 0 var(--gutter); margin-bottom: 30vh; }
