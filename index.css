@@ -124,10 +124,19 @@ h2 { font-size: clamp(38px, 5.2vw, 84px); line-height: .98; }
 .copy h2 + * { margin-top: 1.5em; }
 .fact { color: var(--dim); }
 
+/* The shapes are bright. Where text runs over one, the page is darker behind the text. */
+.copy, #links { position: relative; isolation: isolate; }
+.copy::before, #links::before {
+  content: ''; position: absolute; z-index: -1; inset: -70px -90px; background: rgb(6 7 8 / .78);
+  mask: linear-gradient(transparent, #000 70px calc(100% - 70px), transparent), linear-gradient(90deg, transparent, #000 90px calc(100% - 90px), transparent);
+  mask-composite: intersect;
+}
+#links::before { inset: -130px -90px -60px calc(-1 * var(--gutter) - 90px); background: rgb(6 7 8 / .66); }
+
 .timeline { padding: 0 var(--gutter); margin-bottom: 30vh; }
 .timeline .intro { min-height: 70svh; }
 .job { min-height: 100svh; width: min(100%, 560px); padding-block: 11vh; display: flex; flex-direction: column; justify-content: center; transition: opacity .5s; }
-.live .job:not(.on) { opacity: .28; } /* only once the script runs and can light them up again */
+.live .job:not(.on) { opacity: .68; } /* only once the script runs and can light them up again */
 .job h3 { font-weight: 300; font-stretch: 118%; font-size: clamp(30px, 3.5vw, 54px); line-height: 1.04; letter-spacing: -.028em; }
 .job .role { margin-top: 1em; border-left: 2px solid var(--y); padding-left: 18px; }
 .job strong { font-weight: 600; font-size: 19px; display: block; }
@@ -142,6 +151,7 @@ h2 { font-size: clamp(38px, 5.2vw, 84px); line-height: .98; }
 .more { min-height: 0; padding-block: 0; margin-bottom: 60vh; } /* gone before the next shape forms */
 .repos li + li { margin-top: .7em; }
 .repos a { font-weight: 600; margin-right: .3em; padding-block: 9px; } /* a taller target for fingers */
+.repos .source { font-weight: 400; margin: 0; white-space: nowrap; }
 
 #skillset { display: grid; gap: 4px; }
 #skillset button { all: unset; box-sizing: border-box; cursor: pointer; width: 100%; padding: 13px 0 14px; pointer-events: auto; position: relative; }
@@ -160,12 +170,12 @@ summary { cursor: pointer; padding: 10px 0; text-decoration: underline; text-dec
 
 .contact { min-height: 120svh; padding: 34vh var(--gutter) 0; display: flex; flex-direction: column; }
 .contact h2 { font-size: clamp(48px, 9.4vw, 164px); }
-.contact > p { max-width: 36em; text-wrap: balance; margin-top: 1em; font-size: clamp(18px, 1.5vw, 23px); text-shadow: var(--lift); }
+.contact > p { position: relative; z-index: 1; max-width: 36em; text-wrap: balance; margin-top: 1em; font-size: clamp(18px, 1.5vw, 23px); text-shadow: var(--lift); }
 #links { display: flex; flex-wrap: wrap; gap: 14px clamp(28px, 4vw, 64px); margin-top: 2em; }
 #links a { display: block; padding: 8px 0; text-decoration: none; }
 #links span { font-size: clamp(24px, 2.6vw, 40px); font-weight: 450; font-stretch: 116%; letter-spacing: -.02em; text-decoration: underline 1.5px var(--x); text-underline-offset: .28em; text-shadow: var(--lift), 0 0 26px #060708, 0 0 40px #060708; }
 #links a:hover span { text-decoration-thickness: 3px; }
-#links small { display: block; margin-top: 4px; font-size: 15px; font-weight: 400; font-stretch: 103%; letter-spacing: 0; color: var(--ink); text-shadow: var(--lift); }
+#links small { display: block; margin-top: 6px; font-size: 16px; font-weight: 500; font-stretch: 103%; letter-spacing: 0; color: var(--ink); text-shadow: var(--lift); }
 footer { margin-top: auto; padding: 40px 0 26px; color: var(--ink); font-size: 15px; text-shadow: var(--lift); }
 
 /* Plain CSS, so the name appears even while the 3D code is still downloading. */
