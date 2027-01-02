@@ -134,6 +134,8 @@ h2 { font-size: clamp(38px, 5.2vw, 84px); line-height: .98; }
 /* Without this the darker part would make the page wider than the screen. */
 main { overflow-x: clip; }
 #links::before { inset: -130px -90px -60px calc(-1 * var(--gutter) - 90px); background: rgb(6 7 8 / .66); }
+/* On wide screens nothing bright runs behind this text, and the layer would dim the names in the picture. */
+@media (min-width: 821px) { #github::before { content: none; } }
 
 .timeline { padding: 0 var(--gutter); margin-bottom: 30vh; }
 .timeline .intro { min-height: 70svh; }
@@ -150,7 +152,6 @@ main { overflow-x: clip; }
 .open .code { margin-left: 18px; font-size: 17px; font-weight: 400; font-stretch: 103%; letter-spacing: 0; white-space: nowrap; }
 .open small { display: block; margin-top: 8px; font-size: 15px; color: var(--dim); }
 
-.more { min-height: 0; padding-block: 0; margin-bottom: 60vh; } /* gone before the next shape forms */
 .repos li + li { margin-top: .7em; }
 .repos a { font-weight: 600; margin-right: .3em; padding-block: 9px; } /* a taller target for fingers */
 .repos .source { font-weight: 400; margin: 0; white-space: nowrap; }
